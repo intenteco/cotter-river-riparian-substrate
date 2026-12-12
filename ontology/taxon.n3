@@ -1,0 +1,14 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/taxa/cotter-river-riparian-substrate> a eco:NaturalEmbodiment ;
+    dct:title "Cotter River Riparian Granite & Cobble Substrate" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "1.05"^^xsd:decimal ;
+    eco:canopyWidthM "3.37"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cotter-river-riparian-substrate#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cotter-river-riparian-substrate#socket_ecological_couple> .
